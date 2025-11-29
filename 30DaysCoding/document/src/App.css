@@ -1,0 +1,54 @@
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+textarea {
+  width: 100%;
+  font-size: 1rem;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+
+.highlight {
+  background-color: yellow;
+  color: white;
+  transition: background-color 0.5s ease;
+}
+
+.output {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px auto;
+  gap: 10px;
+  color: #555;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ccc;
+  border-top-color: #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

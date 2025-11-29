@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+section {
+  width: 80%;
+  margin-top: 5%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+}
+.card {
+  width: 250px;
+  padding: 20px;
+}
+.image img {
+  width: 150px;
+  height: 200px;
+}
+.details button {
+  padding: 5px 10px;
+  border: none;
+  font-weight: bold;
+  color: #fff;
+  background-color: orange;
+  border-radius: 5px;
+  cursor: pointer;
+}
